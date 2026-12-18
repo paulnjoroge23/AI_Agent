@@ -14,6 +14,6 @@
 ## Contributing
 
 1. Clone the repository :
-'''bash
+```bash
 git clone https://github.com/paulnjoroge23/AI_Agent
 cd AI_Agent
