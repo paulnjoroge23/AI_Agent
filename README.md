@@ -4,7 +4,8 @@
 
 ## Overview
 
-- 'AI_Agent' let's you prompt directly from the terminal 
+- 'AI_Agent' let's you prompt directly from the terminal  
+
 
 ## Prerequisites
 
