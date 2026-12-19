@@ -14,6 +14,17 @@ def get_files_info(working_directory: str, directory: str = ".") -> str:
          if not os.path.isdir(target_dir):
             return f'Error: "{directory}" is not a directory'
          return f'Success: "{directory}" is within the working directory'
+         
+         
+         try:
+
+            with os.scandir(target_dir) as entries:
+               for entry in entries :
+                  nature = True if entry.isdir() else False
+                  size = entry.stat().st_size() if entry.isfile() else '-'
+                  print(f'- {entry}: file_size ={size} bytes, is_dir={nature}' )
+         except Exception as e:
+             print(f'ERROR:{e}')
 
      except Exception as e:
          print(e)
