@@ -1,7 +1,7 @@
 [project]
 name = "ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "An AI agent that is light which runs on terminal without opening browser or app"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
